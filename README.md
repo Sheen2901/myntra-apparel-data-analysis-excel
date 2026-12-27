@@ -33,8 +33,8 @@ An end-to-end data cleaning, analysis, and dynamic lookup project performed on a
 ---
 
 ## 📂 Repository Files
-* `Myntra_Apparel_Analysis.xlsx` — Complete workbook with raw data, cleaned tables, and the interactive search tool.
-* `Myntra_Apparel_Presentation.pdf` — Full 15-slide breakdown of business context, formulas, and results.
+* `Myntra_Apparel_Analysis.xlsx` — Complete workbook with raw data, cleaned tables, and the interactive search tool.https://docs.google.com/spreadsheets/d/1C7n5cjNCf3PCy6GaC0jTz0S9tW_LLM0T/edit?usp=drivesdk&ouid=105712810664005448449&rtpof=true&sd=true
+* `Myntra_Apparel_Presentation.pdf` — Full 15-slide breakdown of business context, formulas, and results.https://drive.google.com/file/d/1TjbNOirHgN0L2l6AnGLMxDyv3mC2ulx6/view?usp=drivesdk
 
 ---
 
